@@ -1,0 +1,16 @@
+# SkillSim tools — Python dependencies
+# Install with: pip install -r requirements.txt
+
+# Computer vision (must be >= 4.8 for aruco in objdetect module)
+opencv-python>=4.8.0
+opencv-contrib-python>=4.8.0   # provides aruco in older builds; harmless if unused
+
+# Image handling and PDF generation
+Pillow>=10.0.0
+reportlab>=4.0.0               # preferred PDF backend (physical-size correct)
+
+# Numerical / data
+numpy>=1.24.0
+
+# Optional: preview
+matplotlib>=3.7.0

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Hindi string resources.
+    TTS note: Android's TextToSpeech will use the Hindi voice when the system language is Hindi.
+    If no Hindi TTS voice is installed, the app falls back to English TTS + this on-screen text.
+-->
+<resources>
+    <string name="app_name">स्किलसिम</string>
+
+    <!-- Permissions -->
+    <string name="perm_camera_rationale">कैमरा स्प्रेयर की स्थिति ट्रैक करता है और कागज़ पर स्प्रे पैटर्न की फोटो लेता है।</string>
+    <string name="perm_mic_rationale">माइक्रोफ़ोन स्प्रे की आवाज़ पहचानता है ताकि पता चल सके कि आप कब स्प्रे कर रहे हैं।</string>
+
+    <!-- Practice HUD -->
+    <string name="hud_distance">दूरी</string>
+    <string name="hud_pitch">कोण (पिच)</string>
+    <string name="hud_yaw">कोण (यॉ)</string>
+    <string name="hud_speed">गति</string>
+    <string name="hud_tracking">ट्रैकिंग</string>
+    <string name="hud_spray_on">स्प्रे हो रहा है</string>
+    <string name="hud_spray_off">स्प्रे नहीं हो रहा</string>
+
+    <!-- Quality verdict -->
+    <string name="quality_pass">स्ट्रोक दर्ज किया गया</string>
+    <string name="quality_fail">ट्रैकिंग ठीक नहीं थी — कृपया यह स्ट्रोक दोबारा करें</string>
+
+    <!-- Diagnosis -->
+    <string name="diagnosis_title">संभावित कारण</string>
+    <string name="diagnosis_uncertain">कारण अभी अनिश्चित है</string>
+    <string name="diagnosis_speed">गति सबसे संभावित कारण है (%1$d%%)</string>
+    <string name="diagnosis_angle">स्प्रे कोण सबसे संभावित कारण है (%1$d%%)</string>
+    <string name="diagnosis_distance">दूरी सबसे संभावित कारण है (%1$d%%)</string>
+
+    <!-- Coverage -->
+    <string name="coverage_fraction">कवरेज</string>
+    <string name="coverage_gaps">गैप</string>
+    <string name="coverage_uniformity">एकसमानता</string>
+    <string name="coverage_proxy_note">कागज़ पर पानी एक कवरेज अनुमान है, पेंट गुणवत्ता का माप नहीं।</string>
+
+    <!-- Actions -->
+    <string name="action_start_session">सत्र शुरू करें</string>
+    <string name="action_capture_dry">सूखा बेसलाइन कैप्चर करें</string>
+    <string name="action_capture_wet">गीला पैटर्न अभी कैप्चर करें</string>
+    <string name="action_export">सत्र निर्यात करें</string>
+    <string name="action_next">अगला</string>
+    <string name="action_repeat">स्ट्रोक दोहराएं</string>
+</resources>

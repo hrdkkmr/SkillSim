@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SkillSim</string>
+
+    <!-- Permissions -->
+    <string name="perm_camera_rationale">The camera tracks the sprayer position and photographs the spray pattern on the paper.</string>
+    <string name="perm_mic_rationale">The microphone detects the spray hiss to automatically detect when you are spraying.</string>
+
+    <!-- Screens -->
+    <string name="screen_setup">Setup</string>
+    <string name="screen_practice">Practice</string>
+    <string name="screen_stroke_result">Stroke Result</string>
+    <string name="screen_probe">Probe Session</string>
+    <string name="screen_drill">Drill</string>
+    <string name="screen_transfer">Transfer Test</string>
+    <string name="screen_progress">Progress</string>
+    <string name="screen_instructor">Instructor View</string>
+    <string name="screen_debug">Debug</string>
+
+    <!-- Practice HUD -->
+    <string name="hud_distance">Distance</string>
+    <string name="hud_pitch">Angle (pitch)</string>
+    <string name="hud_yaw">Angle (yaw)</string>
+    <string name="hud_speed">Speed</string>
+    <string name="hud_tracking">Tracking</string>
+    <string name="hud_spray_on">SPRAYING</string>
+    <string name="hud_spray_off">Not spraying</string>
+
+    <!-- Quality verdict -->
+    <string name="quality_pass">Stroke recorded</string>
+    <string name="quality_fail">Tracking was unreliable — please repeat that stroke</string>
+
+    <!-- Diagnosis (always "likely cause", never "proven") -->
+    <string name="diagnosis_title">Likely contributing cause</string>
+    <string name="diagnosis_uncertain">Cause still uncertain</string>
+    <string name="diagnosis_speed">Speed is the most likely cause (%1$d%%)</string>
+    <string name="diagnosis_angle">Spray angle is the most likely cause (%1$d%%)</string>
+    <string name="diagnosis_distance">Distance is the most likely cause (%1$d%%)</string>
+
+    <!-- Coverage -->
+    <string name="coverage_fraction">Coverage</string>
+    <string name="coverage_gaps">Gaps</string>
+    <string name="coverage_uniformity">Uniformity</string>
+    <string name="coverage_proxy_note">Water on paper is a coverage proxy, not a paint-quality measurement.</string>
+
+    <!-- Actions -->
+    <string name="action_start_session">Start Session</string>
+    <string name="action_capture_dry">Capture dry baseline</string>
+    <string name="action_capture_wet">Capture wet pattern now</string>
+    <string name="action_export">Export session</string>
+    <string name="action_next">Next</string>
+    <string name="action_repeat">Repeat stroke</string>
+</resources>

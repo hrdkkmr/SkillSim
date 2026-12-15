@@ -1,0 +1,10 @@
+stroke_id,session_id,timestamp,gt_distance_mm,app_distance_mm,gt_pitch_deg,app_pitch_deg,gt_yaw_deg,app_yaw_deg,gt_speed_mm_s,app_speed_mm_s,notes
+# Fill in one row per stroke during a measurement session.
+# gt_* columns: manual measurement (ruler / protractor / stopwatch).
+# app_* columns: copy from the app's debug export for the same stroke_id.
+# Keep the phone at a fixed known distance and angle for distance/angle rows.
+# For speed rows: mark the start and end of the stroke with masking tape,
+#   measure the distance, divide by the duration from a stopwatch.
+# Delete this comment row before running measurement_accuracy.py.
+example_stroke_1,session_001,2026-01-01T10:00:00,200.0,198.5,90.0,89.2,0.0,1.1,150.0,148.3,fixed 20cm flat
+example_stroke_2,session_001,2026-01-01T10:00:10,250.0,251.2,90.0,90.5,0.0,-0.3,200.0,201.1,fixed 25cm flat

@@ -1,0 +1,41 @@
+# Android / Gradle
+.gradle/
+local.properties
+*.iml
+.idea/
+*.DS_Store
+build/
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+*.ap_
+
+# Android Studio
+*.iws
+*.ipr
+out/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+.pytest_cache/
+
+# Analysis outputs (generated; don't commit)
+analysis/results/
+tools/*.pdf
+
+# Exported session data (may contain PII)
+exports/
+
+# OS
+Thumbs.db
+.DS_Store
