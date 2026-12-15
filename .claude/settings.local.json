@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip install:*)",
+      "Bash(python make_marker_sheet.py --size A4 --out . --no-validate)",
+      "Bash(python -c ':*)"
+    ]
+  }
+}
